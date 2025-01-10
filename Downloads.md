@@ -1,4 +1,7 @@
 Use the links below to download:
 
-[plc-logic-prover-win-0.1.15.exe](https://github.com/controlx-io/logic-prover-support/blob/master/release-notes/plc-logic-prover-0.1.11.md)
+For Windows: [plc-logic-prover-win-0.1.15.exe](https://github.com/controlx-io/logic-prover-support/blob/master/releases/plc-logic-prover-win-0.1.15.exe)
 
+For MacOS: [plc-logic-prover-mac-0.1.15.dmg](https://github.com/controlx-io/logic-prover-support/blob/master/releases/plc-logic-prover-mac-0.1.15.dmg)
+
+For Linux: [plc-logic-prover-linux-0.1.15.AppImage](https://github.com/controlx-io/logic-prover-support/blob/master/releases/plc-logic-prover-linux-0.1.15.AppImage)
