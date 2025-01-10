@@ -27,6 +27,7 @@ One key limitation of manual testing is that it’s not the best method for PLC 
 Furthermore, manual testing with simulated logic in the production PLC program requires additional attention. The created simulation logic will pose high safety risks if left enabled during the production.
 
 ![Screenshot 2025-01-10 at 2 06 29 PM](https://github.com/user-attachments/assets/6e185bc0-d3d5-4b81-8187-9e47e17e35a4)
+
 **Fig.1 - Risk of compromised PLC logic integrity**
 
 
@@ -49,6 +50,7 @@ The downfall of automated testing is that, unlike manual testing, there is littl
 For small projects, automated testing is relatively expensive because it requires additional resources. However, if your project calls for automated testing, such as high safety requirements, this investment will most likely pay for itself and be more cost-effective over time.
 
 ![Screenshot 2025-01-10 at 2 08 28 PM](https://github.com/user-attachments/assets/730fb15d-d92c-486b-aae1-c90968e0500d)
+
 **Fig.2 - ROI of automated testing**
 
 ## Complementing Testing with Tools
