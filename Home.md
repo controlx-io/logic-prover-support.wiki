@@ -1,1 +1,2 @@
-Welcome to the logic-prover-support wiki!
+The quality of a PLC program is defined by the quantity of tests!
+
