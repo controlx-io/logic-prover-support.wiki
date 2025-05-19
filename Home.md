@@ -8,7 +8,7 @@ PLC Logic Prover is PLC logic testing software.
 
 It simulates hardware IOs by implementing a specification-based testing method of PLC logic that examines the functionality of an application without peering into its internal structures or workings.
 
-[YouTube: Testing ControlLogix PLC program with PLC Logic Prover](https://youtu.be/mqnoIidcTMA)
+[YouTube: Testing ControlLogix PLC program with PLC Logic Prover](https://youtu.be/mqnoIidcTMA?si=qDlwwDOGEWO5rEPb&t=625)
 
 [YouTube: Introduction of PLC Logic Prover (a super quick walkthrough) ](https://www.youtube.com/watch?v=ADsi_CDMr70)
 
