@@ -10,7 +10,7 @@ It simulates hardware IOs by implementing a specification-based testing method o
 
 [YouTube: Testing ControlLogix PLC program with PLC Logic Prover](https://youtu.be/mqnoIidcTMA)
 
-[YouTube: Introduction of PLC Logic Prover](https://www.youtube.com/watch?v=ADsi_CDMr70)
+[YouTube: Introduction of PLC Logic Prover (a super quick walkthrough) ](https://www.youtube.com/watch?v=ADsi_CDMr70)
 
 ## Features
 
